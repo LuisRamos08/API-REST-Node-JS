@@ -1,0 +1,29 @@
+#Get All Books
+###
+GET http://localhost:3000/books HTTP/1.1
+
+
+# Get By ID
+###
+GET http://localhost:3000/books/4 HTTP/1.1
+
+# Create New Book
+###
+POST http://localhost:3000/books HTTP/1.1
+Content-Type: application/json
+
+{
+  "title": "Cien Años de Soledad",
+  "author": "Gabriel García Márquez",
+  "year": 1967
+}
+
+# Update Book
+###
+PUT http://localhost:3000/books/3 HTTP/1.1
+Content-Type: application/json
+{
+  "title": "1984 (Updated Edition)",
+  "author": "George Orwell",
+  "year": 1949
+}
